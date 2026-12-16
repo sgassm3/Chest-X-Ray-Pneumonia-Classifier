@@ -1,0 +1,18 @@
+{
+  "dataset": "PneumoniaMNIST",
+  "dataset_version": "3.0.2",
+  "image_size": 64,
+  "seed": 42,
+  "epochs": 2,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "positive_class_weight": 0.34745277618775045,
+  "best_validation_metrics": {
+    "loss": 0.0368172587784192,
+    "accuracy": 0.9770992366412213,
+    "roc_auc": 0.9975435589831477
+  },
+  "training_date_utc": "2026-12-16T19:30:21.579027+00:00",
+  "device": "cpu",
+  "weights_file": "resnet18_pneumoniamnist_64.pt"
+}

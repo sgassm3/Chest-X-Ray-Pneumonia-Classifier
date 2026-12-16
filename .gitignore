@@ -14,9 +14,10 @@ venv/
 !.env.example
 
 # Downloaded datasets and generated artifacts
-data/
+/data/
 models/*
 !models/.gitkeep
+!models/*.json
 outputs/*
 !outputs/.gitkeep
 
