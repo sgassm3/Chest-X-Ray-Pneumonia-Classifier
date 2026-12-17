@@ -132,7 +132,7 @@ docker run --rm -p 8080:8080 --name chest-xray-api chest-xray-pneumonia-classifi
 Then open <http://127.0.0.1:8080/docs>. Stop the foreground container with `Ctrl+C`.
 
 ## Screenshots
-![Screenshot 2026-12-17 at 11-01-46 Chest X-Ray Pneumonia Classifier - Swagger UI.png](../../Downloads/Screenshot%202026-12-17%20at%2011-01-46%20Chest%20X-Ray%20Pneumonia%20Classifier%20-%20Swagger%20UI.png)
+![Prediction API screenshot](docs/predict_API.png)
 ## Continuous integration
 
 GitHub Actions runs pytest and builds the Docker image on pushes and pull requests. The checkpoint `models/resnet18_pneumoniamnist_64.pt` is included in the image and must be committed for CI and deployment builds to contain a working model. Dataset downloads and generated outputs remain ignored.
