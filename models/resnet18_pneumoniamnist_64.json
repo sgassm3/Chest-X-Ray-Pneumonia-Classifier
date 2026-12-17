@@ -14,5 +14,19 @@
   },
   "training_date_utc": "2026-12-16T19:30:21.579027+00:00",
   "device": "cpu",
-  "weights_file": "resnet18_pneumoniamnist_64.pt"
+  "weights_file": "resnet18_pneumoniamnist_64.pt",
+  "decision_threshold": 0.6076261401176453,
+  "threshold_selection_method": "maximum Youden J (sensitivity + specificity - 1)",
+  "validation_threshold_metrics": {
+    "threshold": 0.6076261401176453,
+    "precision": 0.9947643979057592,
+    "recall": 0.9768637532133676,
+    "specificity": 0.9851851851851852,
+    "f1": 0.9857328145265889,
+    "youden_j": 0.9620489383985529,
+    "tn": 133,
+    "fp": 2,
+    "fn": 9,
+    "tp": 380
+  }
 }
