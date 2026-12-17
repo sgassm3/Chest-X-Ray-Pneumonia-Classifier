@@ -15,7 +15,7 @@ from fastapi import FastAPI, File, HTTPException, UploadFile
 from PIL import Image, UnidentifiedImageError
 from pydantic import BaseModel
 
-from chest_xray_classifier.data.dataset import image_transform
+from chest_xray_classifier.data.preprocessing import image_transform
 from chest_xray_classifier.gradcam.heatmap import create_gradcam
 from chest_xray_classifier.model.resnet import build_model
 

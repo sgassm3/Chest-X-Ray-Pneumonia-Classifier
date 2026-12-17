@@ -1,0 +1,16 @@
+.git
+.github
+.idea
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+data/
+outputs/
+tests/
+docs/
+main.py
+models/*
+!models/resnet18_pneumoniamnist_64.pt
+!models/resnet18_pneumoniamnist_64.json
